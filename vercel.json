@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/resume", "destination": "/assets/Sarin_MS_Backend_Resume.pdf" }
+  ]
+}
