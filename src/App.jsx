@@ -1,40 +1,25 @@
-import React from "react";
 import { Analytics } from "@vercel/analytics/react";
 import Navbar from "./components/Navbar";
-import Hero from "./sections/Hero";
-import About from "./sections/About";
-import Skills from "./sections/Skills";
-import Projects from "./sections/Projects";
-import Experience from "./sections/Experience";
 import Footer from "./components/Footer";
-import ScrollProgress from "./components/ScrollProgress";
+import Hero from "./sections/Hero";
+import Activity from "./sections/Activity";
+import Projects from "./sections/Projects";
+import About from "./sections/About";
+import Experience from "./sections/Experience";
 
-function App() {
+export default function App() {
   return (
-    <div className="min-h-screen relative">
-      <ScrollProgress />
+    <div className="page" id="home">
       <Navbar />
       <main>
-        <div id="home">
-          <Hero />
-        </div>
-        <div id="about">
-          <About />
-        </div>
-        <div id="skills">
-          <Skills />
-        </div>
-        <div id="projects">
-          <Projects />
-        </div>
-        <div id="experience">
-          <Experience />
-        </div>
+        <Hero />
+        <Activity />
+        <Projects />
+        <About />
+        <Experience />
       </main>
       <Footer />
       <Analytics />
     </div>
   );
 }
-
-export default App;
