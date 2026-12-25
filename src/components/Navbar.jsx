@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { LuArrowUpRight, LuMenu, LuX } from "react-icons/lu";
 
-export default function Navbar() {
+export default function Navbar({ homePage = true }) {
   const [open, setOpen] = useState(false);
   const toggle = useRef(null);
 
@@ -23,7 +23,7 @@ export default function Navbar() {
         if (event.target.closest("a")) setOpen(false);
       }}
     >
-      <a className="brand" href="#home" aria-label="Sarin M S, home">
+      <a className="brand" href={homePage ? "#home" : "/#home"} aria-label="Sarin M S, home">
         <img src="/icons/mark.svg" width="34" height="32" alt="" />
         <span>
           sarin<span className="accent">.</span>ms
@@ -40,9 +40,9 @@ export default function Navbar() {
         {open ? <LuX /> : <LuMenu />}
       </button>
       <nav id="navigation" aria-label="Portfolio">
-        <a href="#projects">Work</a>
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
+        <a href={homePage ? "#projects" : "/#projects"}>Work</a>
+        <a href={homePage ? "#about" : "/#about"}>About</a>
+        <a href={homePage ? "#experience" : "/#experience"}>Experience</a>
       </nav>
       <a className="contact-link" href="#contact">
         Get in touch <LuArrowUpRight aria-hidden />

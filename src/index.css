@@ -702,7 +702,13 @@ footer h2 {
   margin-right: auto;
 }
 footer a:first-of-type {
-  color: var(--accent-ink);
+  color: var(--paper);
+}
+footer .footer-email {
+  gap: 9px;
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1;
 }
 @container (max-width:750px) {
   .page {
@@ -909,3 +915,13 @@ footer a:first-of-type {
     font-size: 23px;
   }
 }
+
+/* Organization identities in the experience accordion. */
+.experience details summary { display: flex; gap: clamp(12px, 1.5cqw, 20px); align-items: center; min-height: 78px; }
+.experience-logo { width: clamp(44px, 5cqw, 62px); aspect-ratio: 1; display: grid; place-items: center; background: #f5f4ef; border-radius: 10px; flex: none; padding: 6px; }
+.experience-logo img { width: 100%; height: 100%; object-fit: contain; }
+.experience-label { min-width: 0; display: block; line-height: 1.35; }
+.experience details p { padding-left: calc(clamp(44px, 5cqw, 62px) + clamp(12px, 1.5cqw, 20px)); padding-bottom: 22px; }
+@container (max-width: 540px) { .experience details p { padding-left: 0; } }
+
+.experience { border-bottom: 0; }
