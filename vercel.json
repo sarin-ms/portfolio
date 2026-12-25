@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/resume",
-      "destination": "/assets/Sarin_MS_Backend_Resume.pdf"
+      "destination": "/assets/Sarin_MS_Resume.pdf"
     },
     {
       "source": "/work/:slug",

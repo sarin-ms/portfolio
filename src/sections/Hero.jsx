@@ -16,7 +16,7 @@ export default function Hero() {
           <a className="action primary" href="#projects">
             View work <LuArrowDown aria-hidden />
           </a>
-          <a className="action resume" href="/assets/Sarin_MS_Backend_Resume.pdf" target="_blank" rel="noopener">
+          <a className="action resume" href="/assets/Sarin_MS_Resume.pdf" target="_blank" rel="noopener">
             <LuFileText aria-hidden /> Resume
           </a>
         </div>
